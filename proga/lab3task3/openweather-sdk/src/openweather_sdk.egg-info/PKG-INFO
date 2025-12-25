@@ -1,0 +1,35 @@
+Metadata-Version: 2.4
+Name: openweather-sdk
+Version: 0.1.0
+Summary: SDK для работы с OpenWeather API
+Home-page: https://github.com/zawinn/openweather-sdk
+Author: Александр
+Author-email: ilchenkoa2015@mail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.25.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# OpenWeather SDK
+
+Простой и удобный Python SDK для работы с OpenWeather API.
+
+![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![PyPI Version](https://img.shields.io/pypi/v/openweather-sdk.svg)
+
+## 📦 Установка
+
+```bash
+pip install openweather-sdk
